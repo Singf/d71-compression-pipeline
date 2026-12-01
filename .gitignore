@@ -1,1 +1,12 @@
-
+# 접속 토큰이 담긴 환경 파일 (과제 안내문: 업로드 제외)
+.env
+**/.env
+# 캐시·체크포인트·가상환경
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+.cache/
+.venv/
+venv/
+# 리허설 임시 폴더
+work_d71/rehearsal-*/
