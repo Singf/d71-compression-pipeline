@@ -1,7 +1,7 @@
 # 경량화 파이프라인 수행 기록
 
-- 이름:
-- GitHub 저장소 주소:
+- 이름:지승환
+- GitHub 저장소 주소:https://github.com/Singf/d71-compression-pipeline
 - 실행 환경: Docker Compose(`local_d71/`), `python:3.12-slim`, JupyterLab 4.6.6, CPU. 합성 평가 자료만 사용
 - 구현·검사한 범위 / 미완성 범위: Step 0~6 코드 작성·실행 완료(공개 테스트 14 + 내 경계 테스트 11 = 25 passed). Step 7 업로드까지 완료
 
