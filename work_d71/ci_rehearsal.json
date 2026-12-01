@@ -1,0 +1,12 @@
+[
+  {
+    "step": "Regression",
+    "returncode": 0,
+    "stdout": "\u001b[32m.\u001b[0m\u001b[32m.\u001b[0m\u001b[32m.\u001b[0m\u001b[32m.\u001b[0m\u001b[32m.\u001b[0m\u001b[32m.\u001b[0m\u001b[32m.\u001b[0m\u001b[32m.\u001b[0m\u001b[32m.\u001b[0m\u001b[32m.\u001b[0m\u001b[32m.\u001b[0m\u001b[32m.\u001b[0m\u001b[32m.\u001b[0m\u001b[32m.\u001b[0m\u001b[32m.\u001b[0m\u001b[32m.\u001b[0m\u001b[32m.\u001b[0m\u001b[32m.\u001b[0m\u001b[32m.\u001b[0m\u001b[32m.\u001b[0m\u001b[32m.\u001b[0m\u001b[32m.\u001b[0m\u001b[32m.\u001b[0m\u001b[32m.\u001b[0m\u001b[32m.\u001b[0m\u001b[32m                                                [100%]\u001b[0m\n\u001b[32m\u001b[32m\u001b[1m25 passed\u001b[0m\u001b[32m in 0.29s\u001b[0m\u001b[0m\n"
+  },
+  {
+    "step": "Evaluate saved artifacts",
+    "returncode": 0,
+    "stdout": "{\n  \"ok\": true,\n  \"reasons\": [],\n  \"checks\": [\n    {\n      \"group\": \"전제\",\n      \"name\": \"조건·문항\",\n      \"ok\": true,\n      \"details\": []\n    },\n    {\n      \"group\": \"전제\",\n      \"name\": \"요청 실패\",\n      \"ok\": true,\n      \"details\": []\n    },\n    {\n      \"group\": \"품질\",\n      \"name\": \"정답 감소\",\n      \"ok\": true,\n      \"details\": []\n    },\n    {\n      \"group\": \"품질\",\n      \"name\": \"맞음→틀림\",\n      \"ok\": true,\n      \"details\": []\n    },\n    {\n      \"group\": \"품질\",\n      \"name\": \"한자 섞인 답\",\n      \"ok\": true,\n      \"details\": []\n    },\n    {\n      \"group\": \"경량화\",\n      \"name\": \"가중치 비율\",\n      \"ok\": true,\n      \"details\": []\n    },\n    {\n      \"group\": \"경량화\",\n      \"name\": \"응답 시간\",\n      \"ok\": true,\n      \"details\": []\n    }\n  ]\n}\n"
+  }
+]

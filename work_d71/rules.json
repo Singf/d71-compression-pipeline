@@ -1,0 +1,10 @@
+{
+  "max_fail_ratio": 0.003,
+  "max_correct_drop_ratio": 0.003,
+  "max_flip_ratio": 0.01,
+  "min_flips": 0,
+  "max_cjk": 0.003,
+  "max_weight_ratio": 0.45,
+  "slo_ttft": 2.0,
+  "slo_itl": 0.1
+}

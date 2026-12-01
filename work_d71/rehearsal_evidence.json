@@ -1,0 +1,34 @@
+{
+  "1_첫_출시": {
+    "current": "rehearsal-70fdb900ace2-55ff3a18",
+    "previous": null
+  },
+  "2_교체": {
+    "current": "rehearsal-856d7617cdf7-55ff3a18",
+    "previous": "rehearsal-70fdb900ace2-55ff3a18"
+  },
+  "3_중복_출시": {
+    "changed": false,
+    "current": "rehearsal-856d7617cdf7-55ff3a18",
+    "previous": "rehearsal-70fdb900ace2-55ff3a18"
+  },
+  "4_실패_시도": {
+    "gate_ok": false,
+    "사유": [
+      "[품질] 맞음→틀림 1개 [Q1] (허용 0개: 8문항 × 1%, 최소 0개)"
+    ],
+    "current": "rehearsal-856d7617cdf7-55ff3a18",
+    "previous": "rehearsal-70fdb900ace2-55ff3a18"
+  },
+  "5_복구_후": {
+    "current": "rehearsal-70fdb900ace2-55ff3a18",
+    "previous": "rehearsal-70fdb900ace2-55ff3a18"
+  },
+  "확인": {
+    "중복 출시 시 변경 없음 (changed=False)": true,
+    "중복 출시 전후 current·previous 동일 (바이트 비교)": true,
+    "실패 전후 current.json 동일 (바이트 비교)": true,
+    "복구 후 current == 첫 출시 기록": true,
+    "복구 후 previous 유지 (바이트 비교)": true
+  }
+}

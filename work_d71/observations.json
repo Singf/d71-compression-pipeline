@@ -1,0 +1,366 @@
+[
+  {
+    "case": "pass",
+    "comparable": true,
+    "reasons": [],
+    "base_correct": 6,
+    "candidate_correct": 6,
+    "flips": [],
+    "gains": [],
+    "gate": {
+      "ok": true,
+      "reasons": [],
+      "checks": [
+        {
+          "group": "전제",
+          "name": "조건·문항",
+          "ok": true,
+          "details": []
+        },
+        {
+          "group": "전제",
+          "name": "요청 실패",
+          "ok": true,
+          "details": []
+        },
+        {
+          "group": "품질",
+          "name": "정답 감소",
+          "ok": true,
+          "details": []
+        },
+        {
+          "group": "품질",
+          "name": "맞음→틀림",
+          "ok": true,
+          "details": []
+        },
+        {
+          "group": "품질",
+          "name": "한자 섞인 답",
+          "ok": true,
+          "details": []
+        },
+        {
+          "group": "경량화",
+          "name": "가중치 비율",
+          "ok": true,
+          "details": []
+        },
+        {
+          "group": "경량화",
+          "name": "응답 시간",
+          "ok": true,
+          "details": []
+        }
+      ]
+    }
+  },
+  {
+    "case": "same_total_flip",
+    "comparable": true,
+    "reasons": [],
+    "base_correct": 6,
+    "candidate_correct": 6,
+    "flips": [
+      "Q1"
+    ],
+    "gains": [
+      "Q7"
+    ],
+    "gate": {
+      "ok": false,
+      "reasons": [
+        "[품질] 맞음→틀림 1개 [Q1] (허용 0개: 8문항 × 1%, 최소 0개)"
+      ],
+      "checks": [
+        {
+          "group": "전제",
+          "name": "조건·문항",
+          "ok": true,
+          "details": []
+        },
+        {
+          "group": "전제",
+          "name": "요청 실패",
+          "ok": true,
+          "details": []
+        },
+        {
+          "group": "품질",
+          "name": "정답 감소",
+          "ok": true,
+          "details": []
+        },
+        {
+          "group": "품질",
+          "name": "맞음→틀림",
+          "ok": false,
+          "details": [
+            "맞음→틀림 1개 [Q1] (허용 0개: 8문항 × 1%, 최소 0개)"
+          ]
+        },
+        {
+          "group": "품질",
+          "name": "한자 섞인 답",
+          "ok": true,
+          "details": []
+        },
+        {
+          "group": "경량화",
+          "name": "가중치 비율",
+          "ok": true,
+          "details": []
+        },
+        {
+          "group": "경량화",
+          "name": "응답 시간",
+          "ok": true,
+          "details": []
+        }
+      ]
+    }
+  },
+  {
+    "case": "missing_weight",
+    "comparable": true,
+    "reasons": [],
+    "base_correct": 6,
+    "candidate_correct": 6,
+    "flips": [],
+    "gains": [],
+    "gate": {
+      "ok": false,
+      "reasons": [
+        "[경량화] candidate 가중치 측정값이 없거나 잘못됨: None"
+      ],
+      "checks": [
+        {
+          "group": "전제",
+          "name": "조건·문항",
+          "ok": true,
+          "details": []
+        },
+        {
+          "group": "전제",
+          "name": "요청 실패",
+          "ok": true,
+          "details": []
+        },
+        {
+          "group": "품질",
+          "name": "정답 감소",
+          "ok": true,
+          "details": []
+        },
+        {
+          "group": "품질",
+          "name": "맞음→틀림",
+          "ok": true,
+          "details": []
+        },
+        {
+          "group": "품질",
+          "name": "한자 섞인 답",
+          "ok": true,
+          "details": []
+        },
+        {
+          "group": "경량화",
+          "name": "가중치 비율",
+          "ok": false,
+          "details": [
+            "candidate 가중치 측정값이 없거나 잘못됨: None"
+          ]
+        },
+        {
+          "group": "경량화",
+          "name": "응답 시간",
+          "ok": true,
+          "details": []
+        }
+      ]
+    }
+  },
+  {
+    "case": "different_questions",
+    "comparable": false,
+    "reasons": [
+      "조건 불일치: question_hash ('synthetic-eight-v1' != 'different-input')"
+    ],
+    "base_correct": null,
+    "candidate_correct": null,
+    "flips": null,
+    "gains": null,
+    "gate": {
+      "ok": false,
+      "reasons": [
+        "[전제] 조건 불일치: question_hash ('synthetic-eight-v1' != 'different-input')"
+      ],
+      "checks": [
+        {
+          "group": "전제",
+          "name": "조건·문항",
+          "ok": false,
+          "details": [
+            "조건 불일치: question_hash ('synthetic-eight-v1' != 'different-input')"
+          ]
+        },
+        {
+          "group": "전제",
+          "name": "요청 실패",
+          "ok": null,
+          "details": []
+        },
+        {
+          "group": "품질",
+          "name": "정답 감소",
+          "ok": null,
+          "details": []
+        },
+        {
+          "group": "품질",
+          "name": "맞음→틀림",
+          "ok": null,
+          "details": []
+        },
+        {
+          "group": "품질",
+          "name": "한자 섞인 답",
+          "ok": null,
+          "details": []
+        },
+        {
+          "group": "경량화",
+          "name": "가중치 비율",
+          "ok": null,
+          "details": []
+        },
+        {
+          "group": "경량화",
+          "name": "응답 시간",
+          "ok": null,
+          "details": []
+        }
+      ]
+    }
+  },
+  {
+    "case": "slow",
+    "comparable": true,
+    "reasons": [],
+    "base_correct": 6,
+    "candidate_correct": 6,
+    "flips": [],
+    "gains": [],
+    "gate": {
+      "ok": false,
+      "reasons": [
+        "[경량화] SLO(ttft ≤ 2.0s, gap ≤ 0.1s, 실패 0) 만족 조건 없음: 동시 1: ttft 3.0s · gap 0.04s"
+      ],
+      "checks": [
+        {
+          "group": "전제",
+          "name": "조건·문항",
+          "ok": true,
+          "details": []
+        },
+        {
+          "group": "전제",
+          "name": "요청 실패",
+          "ok": true,
+          "details": []
+        },
+        {
+          "group": "품질",
+          "name": "정답 감소",
+          "ok": true,
+          "details": []
+        },
+        {
+          "group": "품질",
+          "name": "맞음→틀림",
+          "ok": true,
+          "details": []
+        },
+        {
+          "group": "품질",
+          "name": "한자 섞인 답",
+          "ok": true,
+          "details": []
+        },
+        {
+          "group": "경량화",
+          "name": "가중치 비율",
+          "ok": true,
+          "details": []
+        },
+        {
+          "group": "경량화",
+          "name": "응답 시간",
+          "ok": false,
+          "details": [
+            "SLO(ttft ≤ 2.0s, gap ≤ 0.1s, 실패 0) 만족 조건 없음: 동시 1: ttft 3.0s · gap 0.04s"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "case": "next_pass",
+    "comparable": true,
+    "reasons": [],
+    "base_correct": 6,
+    "candidate_correct": 6,
+    "flips": [],
+    "gains": [],
+    "gate": {
+      "ok": true,
+      "reasons": [],
+      "checks": [
+        {
+          "group": "전제",
+          "name": "조건·문항",
+          "ok": true,
+          "details": []
+        },
+        {
+          "group": "전제",
+          "name": "요청 실패",
+          "ok": true,
+          "details": []
+        },
+        {
+          "group": "품질",
+          "name": "정답 감소",
+          "ok": true,
+          "details": []
+        },
+        {
+          "group": "품질",
+          "name": "맞음→틀림",
+          "ok": true,
+          "details": []
+        },
+        {
+          "group": "품질",
+          "name": "한자 섞인 답",
+          "ok": true,
+          "details": []
+        },
+        {
+          "group": "경량화",
+          "name": "가중치 비율",
+          "ok": true,
+          "details": []
+        },
+        {
+          "group": "경량화",
+          "name": "응답 시간",
+          "ok": true,
+          "details": []
+        }
+      ]
+    }
+  }
+]

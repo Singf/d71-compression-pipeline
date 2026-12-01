@@ -1,0 +1,36 @@
+{
+  "changed_rule": {
+    "min_flips": {
+      "original": 0,
+      "alternate": 1
+    }
+  },
+  "original": {
+    "ok": false,
+    "reasons": [
+      "[품질] 맞음→틀림 1개 [Q1] (허용 0개: 8문항 × 1%, 최소 0개)"
+    ],
+    "checks": {
+      "조건·문항": true,
+      "요청 실패": true,
+      "정답 감소": true,
+      "맞음→틀림": false,
+      "한자 섞인 답": true,
+      "가중치 비율": true,
+      "응답 시간": true
+    }
+  },
+  "alternate": {
+    "ok": true,
+    "reasons": [],
+    "checks": {
+      "조건·문항": true,
+      "요청 실패": true,
+      "정답 감소": true,
+      "맞음→틀림": true,
+      "한자 섞인 답": true,
+      "가중치 비율": true,
+      "응답 시간": true
+    }
+  }
+}
